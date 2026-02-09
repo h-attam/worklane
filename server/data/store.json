@@ -1,0 +1,47 @@
+{
+  "projects": [
+    {
+      "id": "8f74df6f-376e-4670-b5a8-e3f7ac1f561e",
+      "title": "Worklane MVP",
+      "description": "Prodüksiyon odaklı görev takip akışı.",
+      "owner": "admin@worklane.test",
+      "startDate": "2026-02-09T13:36:01.598Z",
+      "endDate": null,
+      "createdAt": "2026-02-09T13:36:01.601Z",
+      "updatedAt": "2026-02-09T13:36:01.601Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "3bf6fc8e-7878-459a-a7ab-3d33ff54b193",
+      "projectId": "8f74df6f-376e-4670-b5a8-e3f7ac1f561e",
+      "title": "Yol haritası güncelle",
+      "description": "Dashboard ve proje detay sayfaları tanımlanmalı.",
+      "assignee": "Ürün Takımı",
+      "dueDate": null,
+      "priority": "medium",
+      "status": "Todo",
+      "createdAt": "2026-02-09T13:36:01.601Z",
+      "updatedAt": "2026-02-09T13:36:01.601Z",
+      "history": [
+        {
+          "id": "72f075d6-4473-47ae-900c-b8624e66a088",
+          "type": "system",
+          "message": "Görev oluşturuldu.",
+          "createdAt": "2026-02-09T13:36:01.601Z"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1",
+      "email": "admin@test.com",
+      "password": "$2b$10$DLYt9Q8cRJlW.fG6rvIG1.QKx3OiXv3b8BtrHFxcVhESFkZkaxYWW",
+      "name": "Worklane Admin",
+      "role": "admin"
+    }
+  ],
+  "comments": [],
+  "notifications": []
+}
