@@ -126,6 +126,4 @@ Bu uygulama katı güvenlik standartlarına uyar:
 - **Hız Sınırlaması (Rate Limiting)**: API'leri kaba kuvvet saldırılarına ve kötüye kullanıma karşı korur.
 - **Girdi Doğrulama**: Veri bütünlüğünü sağlamak için girdiler doğrulanır.
 
-## Lisans
 
-Bu proje tescilli bir yazılımdır. İzinsiz kopyalanması veya dağıtılması yasaktır.
